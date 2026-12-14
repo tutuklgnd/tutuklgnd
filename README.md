@@ -11,7 +11,7 @@ Estudante do 3º semestre de **Ciência da Computação** no Instituto Mauá de 
 | Projeto | Descrição | Stack / Tema | Links |
 | :--- | :--- | :--- | :--- |
 | **AcessaBrasil** | Plataforma web acessível desenvolvida em colaboração com a **AACD** para centralizar 28 serviços públicos digitais, validada por 50+ pacientes. Inclui cache/sincronização em `localStorage` para reduzir requisições à API e economizar dados móveis. | `Node.js` `JavaScript` `HTML5` `CSS3` `MongoDB Atlas` `Scrum` | [Site no ar](https://acessabrasil.ong.br) · [Repositório](https://github.com/komilhomilho/Acessa_Brasil) |
-| **Triagem de Alzheimer com IA (GCSP-IMT)** | Protótipo web gratuito e não diagnóstico para triagem preliminar de sinais de Alzheimer por meio de gravação de voz analisada em 21 métricas de áudio (*em desenvolvimento*). | `Figma` `HTML5` `Python` `Machine Learning` | *Em desenvolvimento* |
+| **Triagem de Parkinson com IA (GCSP-IMT)** | Protótipo web gratuito e não diagnóstico para triagem preliminar de sinais de Parkinson por meio de gravação de voz analisada em 21 métricas de áudio (*em desenvolvimento*). | `Figma` `HTML5` `Python` `Machine Learning` | *Em desenvolvimento* |
 | **Artigo IBTECH — Jailbreak no iOS** | Análise técnica sobre segurança mobile no iOS, abordando acesso root, exploits *untethered*, riscos de malware e mitigações da Apple. | `Cibersegurança` `iOS` `Pesquisa Técnica` | [Ler artigo](https://github.com/tutuklgnd/artigo_ibtech) |
 | **Projeto ETEC Júlio Mesquita** | Aplicação web interativa desenvolvida em parceria acadêmica para alunos do ensino médio da ETEC Júlio Mesquita. | `Python` `FastAPI` `HTML` | [Repositório](https://github.com/tutuklgnd/projeto_etec) |
 
